@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-14 11:14:52 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODAzOzIwMjYtMDQtMTQ7IjEwOjMwOjQzICI7Mjg0Nw=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODAzOzIwMjYtMDQtMTQ7IjExOjE0OjUyICI7MTsyOTU4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite a idade do visitante: &quot;" newline="True"/>
+            <input variable="Idade"/>
+            <if expression="(Idade &lt;5) OR (Idade &gt;= 65)">
+                <then>
+                    <output expression="&quot;Entrada gratuita&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Entrada Pago&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

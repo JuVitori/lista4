@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Dev_1o_Ano"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-14 01:32:43 "/>
+        <attribute name="created" value="RGV2XzFvX0FubztETlMxMTgxMjYwODAzOzIwMjYtMDQtMTQ7IjExOjU5OjA0ICI7Mjg1Ng=="/>
+        <attribute name="edited" value="RGV2XzFvX0FubztETlMxMTgxMjYwODAzOzIwMjYtMDQtMTQ7IjAxOjMyOjQzICI7MTsyOTU3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Esgotado" type="String" array="False" size=""/>
+            <output expression="&quot;Produto esta esgotado ? (s/n): &quot;" newline="True"/>
+            <input variable="esgotado"/>
+            <if expression="esgotado= &quot;n&quot;">
+                <then>
+                    <output expression="&quot;Produto disponivel para venda&quot;" newline="True"/>
+                    <output expression="&quot;C&#243;digo de venda execultado&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Por favor reabasteca o estoque&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
